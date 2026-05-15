@@ -23,10 +23,10 @@
   },
   "homepage": "https://github.com/MondiKoci/Comp3104#readme",
   "dependencies": {
-    "gh-pages": "^2.0.1",
+    "gh-pages": "^5.0.0",
     "react": "^16.8.3",
     "react-dom": "^16.8.3",
-    "react-scripts": "2.1.5",
+    "react-scripts": "5.0.1",
     "travis": "^0.1.1",
     "yarn": "^1.0.0"
   },
